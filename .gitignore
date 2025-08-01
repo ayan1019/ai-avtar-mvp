@@ -1,0 +1,63 @@
+# .gitignore for AI Avatar MVP Project
+
+# API keys and sensitive data
+.env
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.python-version
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large model files (if any)
+assets/user_voice/
+assets/user_video/
+assets/outputs/
+
+# Whisper model cache (if using local models)
+.cache/whisper/
+
+# Jupyter notebooks (if any)
+*.ipynb
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Test files (if any)
+test/
+tests/
+*.test.py

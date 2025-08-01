@@ -1,0 +1,9 @@
+streamlit
+openai
+python-dotenv
+requests
+sounddevice
+scipy
+tavus-python-sdk
+google-generativeai
+python-dotenv
